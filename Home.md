@@ -22,7 +22,7 @@
 
 `setup-interfaces`
 
-`setup-dns -d geoipstack.com -n "8.8.8.8 2001:4860:4860::8888"`
+`setup-dns -d maychu.net -n "8.8.8.8 2001:4860:4860::8888"`
 
 `/etc/init.d/networking start`
 
