@@ -43,3 +43,7 @@
 `setup-ntp -c chrony`
 
 `setup-disk -m sys -s 2049`
+
+or on plan 120GB
+
+`setup-disk -m sys -s 3073`
