@@ -1,3 +1,27 @@
+# Installation
+
+`pkg install vm-bhyve grub2-bhyve uefi-edk2-bhyve bhyve-firmware tmux`
+
+`zfs create zroot/vms`
+
+`zfs set mountpoint=/vms zroot/vms`
+
+`sysrc vm_enable="YES"`
+
+`sysrc vm_dir="zfs:zroot/vms"`
+
+`vm init`
+
+# Configs in /etc/rc.conf
+
+`gateway_enable="YES"`
+
+`ipv6_gateway_enable="YES"`
+
+`vm_list="VM01 VM02 VM03"`
+
+`vm_delay="8"`
+
 # Size of memory
 
 3213 -> 3 GB RAM
