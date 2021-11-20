@@ -34,6 +34,8 @@
 
 # Size of memory
 
+2107 --> 2048 MB RAM
+
 3213 -> 3 GB RAM
 
 6339 -> 6144 MB (6GB RAM)
