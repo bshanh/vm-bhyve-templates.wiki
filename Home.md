@@ -46,9 +46,13 @@
 
 `vm create -t alpine-virt -s 128616M VM179`
 
-60GB
+60GB (3GB RAM)
 
 `vm create -t alpine-virt -s 64922M VM179`
+
+15GB (2GB RAM)
+
+`vm create -t alpine-virt -s 17843M VM179`
 
 # Starting OS installation
 
