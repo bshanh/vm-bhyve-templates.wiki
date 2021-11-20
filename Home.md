@@ -12,6 +12,12 @@
 
 `vm init`
 
+`vm switch create public`
+
+`vm switch add public igb0`
+
+(change yours to {em0/igb0/ix0} for being compatible)
+
 # Configs in /etc/rc.conf
 
 `gateway_enable="YES"`
