@@ -28,6 +28,10 @@
 
 `vm_delay="8"`
 
+# Configs in /vms/.config/system.conf
+
+`console="tmux"`
+
 # Size of memory
 
 3213 -> 3 GB RAM
