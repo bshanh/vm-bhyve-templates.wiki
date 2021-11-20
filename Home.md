@@ -48,6 +48,12 @@
 
 `vm create -t alpine-virt -s 64922M VM179`
 
+# Starting OS installation
+
+`vm install VM01 alpine-virt-3.14.3-x86_64.iso`
+
+`vm console VM01`
+
 # Semi-manual installation
 
 `setup-keymap us us`
