@@ -35,6 +35,7 @@
 # Size of memory
 
 2107 --> 2048 MB RAM (virt)
+
 2113 --> 2048 MB RAM (lts)
 
 3213 -> 3 GB RAM
