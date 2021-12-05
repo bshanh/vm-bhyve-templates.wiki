@@ -58,7 +58,7 @@
 
 # Starting OS installation
 
-`vm install VM01 alpine-virt-3.14.3-x86_64.iso`
+`vm install VM01 alpine-virt-3.15.0-x86_64.iso`
 
 `vm console VM01`
 
