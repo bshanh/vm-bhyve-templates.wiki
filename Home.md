@@ -38,7 +38,7 @@
 
 2113 --> 2048 MB RAM (lts)
 
-3213 -> 3 GB RAM
+3218 -> 3 GB RAM
 
 6339 -> 6144 MB (6GB RAM)
 
@@ -46,15 +46,15 @@
 
 120GB
 
-`vm create -t alpine-virt -s 128616M VM179`
+`vm create -t alpine-virt -s 128616M VM01`
 
 60GB (3GB RAM)
 
-`vm create -t alpine-virt -s 64922M VM179`
+`vm create -t alpine-virt -s 64922M VM02`
 
 15GB (2GB RAM)
 
-`vm create -t alpine-virt -s 17843M VM179`
+`vm create -t alpine-virt -s 17843M VM03`
 
 # Starting OS installation
 
@@ -66,7 +66,7 @@
 
 `setup-keymap us us`
 
-`setup-hostname -n sgp`
+`setup-hostname -n demo`
 
 `setup-interfaces`
 
@@ -90,8 +90,8 @@
 
 `setup-ntp -c chrony`
 
-`setup-disk -m sys -s 2049`
+`setup-disk -m sys -s 2048`
 
 or on plan 120GB
 
-`setup-disk -m sys -s 3073`
+`setup-disk -m sys -s 3072`
