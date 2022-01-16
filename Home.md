@@ -34,7 +34,7 @@
 
 # Size of memory
 
-2107 --> 2048 MB RAM (virt)
+2111 --> 2048 MB RAM (virt)
 
 2113 --> 2048 MB RAM (lts)
 
@@ -51,6 +51,10 @@
 60GB (3GB RAM)
 
 `vm create -t alpine-virt -s 64922M VM02`
+
+30GB (2GB RAM) (2111M, virt)
+
+`vm create -t alpine-virt -s 33530M VM144`
 
 15GB (2GB RAM)
 
