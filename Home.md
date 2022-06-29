@@ -50,19 +50,19 @@
 
 60GB (3GB RAM)
 
-`vm create -t alpine-virt -s 64922M VM02`
+`vm create -t alpine-virt -s 64922M VM01`
 
 30GB (2GB RAM) (2111M, virt)
 
-`vm create -t alpine-virt -s 33530M VM144`
+`vm create -t alpine-virt -s 33530M VM01`
 
 15GB (2GB RAM)
 
-`vm create -t alpine-virt -s 17843M VM03`
+`vm create -t alpine-virt -s 17843M VM01`
 
 # Starting OS installation
 
-`vm install VM01 alpine-virt-3.15.0-x86_64.iso`
+`vm install VM01 alpine-virt-3.16.0-x86_64.iso`
 
 `vm console VM01`
 
