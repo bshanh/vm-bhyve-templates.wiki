@@ -40,6 +40,8 @@
 
 3218 -> 3 GB RAM
 
+4264 --> 4 GB (virt)(swap 3072?)
+
 6339 -> 6144 MB (6GB RAM)
 
 # Disk space
