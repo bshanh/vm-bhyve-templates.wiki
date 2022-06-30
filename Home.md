@@ -46,6 +46,9 @@
 
 # Disk space
 
+256GB
+`vm create -d extra -t alpine-virt -s 270646M VM01`
+
 120GB
 
 `vm create -t alpine-virt -s 128616M VM01`
